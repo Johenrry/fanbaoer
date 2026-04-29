@@ -1,0 +1,280 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/start/start",
+			"style": {
+				 "navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/start/login",
+			"style" : 
+			{
+				"navigationBarTitleText" : "登录",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/start/personaltest/question1",
+			"style" : 
+			{
+				 "navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/start/personaltest/question2",
+			"style" : 
+			{
+				 "navigationStyle": "custom",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/start/personaltest/results",
+			"style" : 
+			{
+				 "navigationStyle": "custom",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/my/my",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/recipe",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/community/community",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/ditsheet/dietsheet",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/ditsheet/dietrecord",
+			"style" : 
+			{
+				"navigationBarTitleText" : "饮食记录",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/ditsheet/waterintake",
+			"style" : 
+			{
+				"navigationBarTitleText" : "记录饮水量",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/ditsheet/dietaryintake",
+			"style" : 
+			{
+				"navigationBarTitleText" : "记录饮食摄入量",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/evaluate",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/search",
+			"style" : 
+			{
+				"navigationBarTitleText" : "搜索详情",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/food",
+			"style" : 
+			{
+				"navigationBarTitleText" : "食物详情页",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/customrecipe",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/foodtest",
+			"style" : 
+			{
+				"navigationBarTitleText" : "问卷",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/creating",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/personrecipe",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/recipe/daliyrecipe",
+			"style" : 
+			{
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/community/dietsharedetails",
+			"style" : 
+			{
+				 "navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/community/createdietshare",
+			"style" : 
+			{
+			 "navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/community/addfood",
+			"style" : 
+			{
+				 "navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/my/currentrecipe",
+			"style" : 
+			{
+				 "navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/my/sharedrecpies",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的饮食分享",
+				"enablePullDownRefresh" : false,
+				"navigationBarBackgroundColor":"#FFFFE9"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/my/customrecords",
+			"style" : 
+			{
+				"navigationBarTitleText" : "定制食谱记录",
+				"enablePullDownRefresh" : false,
+				"navigationBarBackgroundColor":"#FFFFE9"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/my/dietreport",
+			"style" : 
+			{
+				"navigationBarTitleText" : "饮食周报",
+				"enablePullDownRefresh" : false,
+				"navigationBarBackgroundColor":"#FFFFE9"
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/my/feedback",
+			"style" : 
+			{
+				 "navigationStyle": "custom"
+			}
+		},
+		
+		{
+			"path" : "pages/Function/NotFound",
+			"style" : 
+			{
+				"navigationBarTitleText" : "缺省页",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MealQainhome/my/customagain",
+			"style" : 
+			{
+				 "navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/start/register",
+			"style" : 
+			{
+				"navigationBarTitleText" : "注册"
+			}
+		}
+	],
+	
+	
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+		
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#f44c54",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/MealQainhome/ditsheet/dietsheet",
+				"iconPath": "static/Ledger.png",
+				"selectedIconPath": "static/Ledger_ok.png",
+				"text": "台账"
+			},
+			{
+				"pagePath": "pages/MealQainhome/recipe/recipe",
+				"iconPath": "static/recipe.png",
+				"selectedIconPath": "static/recipe_ok.png",
+				"text": "食谱"
+			},
+			{
+				"pagePath": "pages/MealQainhome/community/community",
+				"iconPath": "static/community.png",
+				"selectedIconPath": "static/community_ok.png",
+				"text": "社区"
+			},
+			{
+				"pagePath": "pages/MealQainhome/my/my",
+				"iconPath": "static/My.png",
+				"selectedIconPath": "static/My_ok.png",
+				"text": "我的"
+			}
+		]
+	},
+	"uniIdRouter": {}
+	
+}
